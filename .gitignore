@@ -1,20 +1,7 @@
-# Node
 node_modules/
-npm-debug.log
-yarn-error.log
-.pnpm-debug.log
-
-# Next.js
 .next/
 out/
-
-# Env
 .env.local
-.env.*.local
-
-# Mac
 .DS_Store
-
-# Editor
 .vscode/
 .idea/
