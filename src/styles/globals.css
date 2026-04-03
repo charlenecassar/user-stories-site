@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --plum: #3d2d52;
+  --plum-mid: #594a6b;
+  --plum-light: #8b7aa0;
+  --cream: #f7f4f0;
+  --pearl: #ede9e4;
+  --white: #ffffff;
+  --accent-green: #2d9e6b;
+  --accent-teal: #5bb8a0;
+  --text-dark: #1a1220;
+  --text-mid: #4a3d5c;
+  --text-muted: #8a7d96;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--cream);
+  color: var(--text-dark);
+  overflow-x: hidden;
+}
